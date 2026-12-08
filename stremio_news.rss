@@ -5,8 +5,17 @@
     <link>https://blog.stremio.com/category/stremio-news/</link>
     <description>Latest news and updates from the Stremio Blog</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:58:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:16:35 GMT</lastBuildDate>
 
+    <item>
+      <title>Stremio Tech Update #92 – Subtitle Auto Sync and Many Other Features</title>
+      <link>https://blog.stremio.com/stremio-tech-update-92-subtitle-auto-sync-and-many-other-features/</link>
+      <description><![CDATA[We added new features for Windows, MacOS, Linux, Android Mobile, Android TV and Stremio Web. Let’s see what changed! Subtitle Auto Sync We added the subtitle auto sync feature for Stremio Supporters! It is currently available on Windows, MacOS, Linux, Android Mobile, Android TV and Stremio Web. (more platforms coming soon) For Desktop apps (Windows,…]]></description>
+      <pubDate>Mon, 07 Dec 2026 16:01:02 GMT</pubDate>
+      <guid>https://blog.stremio.com/stremio-tech-update-92-subtitle-auto-sync-and-many-other-features/</guid>
+      <enclosure url="https://blog.stremio.com/wp-content/uploads/2026/12/image-4-1024x576.png" length="10000" type="image/png" />
+    </item>
+    
     <item>
       <title>Black Friday Deal and New Free Features</title>
       <link>https://blog.stremio.com/black-friday-deal-and-new-free-features/</link>
@@ -86,15 +95,6 @@
       <pubDate>Wed, 23 Sep 2026 11:11:27 GMT</pubDate>
       <guid>https://blog.stremio.com/stremio-tech-update-85-stremio-desktop-and-stremio-web-update/</guid>
       <enclosure url="https://blog.stremio.com/wp-content/uploads/2026/09/01-hero-4k-1024x576.png" length="10000" type="image/png" />
-    </item>
-    
-    <item>
-      <title>Stremio Tech Update #84 – Stremio Update for MacOS and iOS</title>
-      <link>https://blog.stremio.com/stremio-tech-update-84-stremio-update-for-macos-and-ios/</link>
-      <description><![CDATA[We updated the Stremio iOS app (AltStore) and Stremio MacOS Native app (v2.0.7), here’s what changed: Supporters only: About Live Activities Download Live Activities require iOS 16.2 or later. Due to iOS background-execution restrictions, live progress reporting may pause around 30 seconds after the app enters the background. The download will continue, and the Live…]]></description>
-      <pubDate>Tue, 25 Aug 2026 15:20:25 GMT</pubDate>
-      <guid>https://blog.stremio.com/stremio-tech-update-84-stremio-update-for-macos-and-ios/</guid>
-      <enclosure url="https://blog.stremio.com/wp-content/uploads/2025/10/stremio-tech-update-cat-5-1024x576.png" length="10000" type="image/png" />
     </item>
     
   </channel>
