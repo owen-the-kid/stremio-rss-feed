@@ -5,8 +5,17 @@
     <link>https://blog.stremio.com/category/stremio-news/</link>
     <description>Latest news and updates from the Stremio Blog</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:03:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:30:57 GMT</lastBuildDate>
 
+    <item>
+      <title>Stremio Tech Update #94 – Stremio Desktop and Stremio Web Update</title>
+      <link>https://blog.stremio.com/stremio-tech-update-94-stremio-desktop-and-stremio-web-update/</link>
+      <description><![CDATA[We just released Stremio Web and Stremio Desktop (for Windows, MacOS and Linux), let’s see what changed! Redesigned Downloads and Offline Mode (Desktop Supporters) Seasonal Themes (for all users) Player Browsing and Navigation Windows Shell (v5.0.30) macOS Shell (v5.1.33) Stremio Server (v4.24.0) Stay tuned as we have more surprises for our users in 2026!]]></description>
+      <pubDate>Thu, 17 Dec 2026 14:46:49 GMT</pubDate>
+      <guid>https://blog.stremio.com/stremio-tech-update-94-stremio-desktop-and-stremio-web-update/</guid>
+      <enclosure url="https://blog.stremio.com/wp-content/uploads/2026/12/image-3-1-1024x576.png" length="10000" type="image/png" />
+    </item>
+    
     <item>
       <title>Stremio Tech Update #93 – Stremio Update for MacOS and iOS</title>
       <link>https://blog.stremio.com/stremio-tech-update-93-stremio-update-for-macos-and-ios/</link>
@@ -86,15 +95,6 @@
       <pubDate>Mon, 26 Oct 2026 14:09:11 GMT</pubDate>
       <guid>https://blog.stremio.com/stremio-tech-update-87-stremio-android-tv-update/</guid>
       <enclosure url="https://blog.stremio.com/wp-content/uploads/2025/09/stremio-tech-update-cat-2-1024x576.png" length="10000" type="image/png" />
-    </item>
-    
-    <item>
-      <title>Stremio Tech Update #86 – Stremio Update for MacOS and iOS</title>
-      <link>https://blog.stremio.com/stremio-tech-update-86-stremio-update-for-macos-and-ios/</link>
-      <description><![CDATA[Stremio 2.1 for iOS, iPadOS, tvOS and MacOS is here, and it’s a big one. Highlights Heads up: 2.1 needs iOS 15 or macOS 12 and newer. iOS 13–14 and macOS 10.15–11 are no longer supported. tvOS still needs 15. New Redesigned Improvements Fixes Accessibility System requirements The move to the current Apple SDK and…]]></description>
-      <pubDate>Thu, 22 Oct 2026 18:51:25 GMT</pubDate>
-      <guid>https://blog.stremio.com/stremio-tech-update-86-stremio-update-for-macos-and-ios/</guid>
-      <enclosure url="https://blog.stremio.com/wp-content/uploads/2025/10/stremio-tech-update-blur-8-1024x576.png" length="10000" type="image/png" />
     </item>
     
   </channel>
